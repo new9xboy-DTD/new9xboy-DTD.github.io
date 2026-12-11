@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mở Hướng dẫn Dock hoặc trang chủ chính thức của CogniTab.">
+  <title>Hỗ trợ CogniTab</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 100%/1.5 system-ui, sans-serif;
+      color: #14213a;
+      background: #f2f5fb;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+    }
+    main {
+      width: min(100%, 27rem);
+      padding: clamp(1.5rem, 6vw, 2.5rem);
+      background: #fff;
+      border: 1px solid #dce4f2;
+      border-radius: 1.25rem;
+      box-shadow: 0 12px 40px #1729550d;
+    }
+    .brand { margin: 0; color: #2454bd; font-size: .875rem; font-weight: 700; }
+    h1 { margin: .35rem 0 1.5rem; font-size: clamp(1.65rem, 6vw, 2.125rem); line-height: 1.2; }
+    nav { display: grid; gap: .625rem; }
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      min-height: 3rem;
+      padding: .65rem .875rem;
+      border: 1px solid #cddaf1;
+      border-radius: .7rem;
+      color: #163b89;
+      font-weight: 650;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+    a:first-child { color: #fff; background: #244fc2; border-color: #244fc2; }
+    a:hover { text-decoration: underline; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #2454bd; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">CogniTab</p>
+    <h1>Hỗ trợ ứng dụng</h1>
+    <nav aria-label="Liên kết hỗ trợ">
+      <a href="https://cogni-tab.com/vi/huong-dan"><span>Hướng dẫn Dock</span><span aria-hidden="true">→</span></a>
+      <a href="https://cogni-tab.com/vi/"><span>Trang chủ CogniTab</span><span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+</body>
+</html>
